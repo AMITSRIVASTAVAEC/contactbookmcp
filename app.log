@@ -1,0 +1,26 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.6)
+
+2025-09-23T20:29:42.231+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] c.e.contactbook.ContactBookApplication   : Starting ContactBookApplication v0.0.1-SNAPSHOT using Java 21.0.5 with PID 14636 (C:\MCP-Server\Java-Version\target\contact-book-mcp-0.0.1-SNAPSHOT.jar started by Amit Kumar in C:\MCP-Server\Java-Version)
+2025-09-23T20:29:42.246+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] c.e.contactbook.ContactBookApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-23T20:29:43.644+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8087 (http)
+2025-09-23T20:29:43.673+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-23T20:29:43.675+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2025-09-23T20:29:43.725+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-23T20:29:43.725+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1409 ms
+2025-09-23T20:29:44.261+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-09-23T20:29:44.261+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-09-23T20:29:44.273+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-09-23T20:29:44.276+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-09-23T20:29:44.359+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8087 (http) with context path '/'
+2025-09-23T20:29:44.384+05:30  INFO 14636 --- [contact-book-mcp-server] [           main] c.e.contactbook.ContactBookApplication   : Started ContactBookApplication in 2.734 seconds (process running for 3.405)
+2025-09-23T20:29:49.769+05:30  INFO 14636 --- [contact-book-mcp-server] [nio-8087-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-23T20:29:49.769+05:30  INFO 14636 --- [contact-book-mcp-server] [nio-8087-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-23T20:29:49.769+05:30  INFO 14636 --- [contact-book-mcp-server] [nio-8087-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
